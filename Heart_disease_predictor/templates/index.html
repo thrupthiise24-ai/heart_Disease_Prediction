@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Heart Disease Prediction</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #e3f2fd;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 30px 40px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            flex: 1;
+            margin-right: 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .form-group input {
+            flex: 2;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #28a745;
+            color: #fff;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .submit-btn:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Heart Disease Prediction</h2>
+        <form method="POST" action="/predict">
+            <div class="form-group">
+                <label>Age:</label>
+                <input type="text" name="age" required>
+            </div>
+            <div class="form-group">
+                <label>Sex (1 = male, 0 = female):</label>
+                <input type="text" name="sex" required>
+            </div>
+            <div class="form-group">
+                <label>Chest Pain Type (0–3):</label>
+                <input type="text" name="cp" required>
+            </div>
+            <div class="form-group">
+                <label>Resting BP:</label>
+                <input type="text" name="trestbps" required>
+            </div>
+            <div class="form-group">
+                <label>Cholesterol:</label>
+                <input type="text" name="chol" required>
+            </div>
+            <div class="form-group">
+                <label>Fasting Blood Sugar (1=true, 0=false):</label>
+                <input type="text" name="fbs" required>
+            </div>
+            <div class="form-group">
+                <label>Rest ECG (0–2):</label>
+                <input type="text" name="restecg" required>
+            </div>
+            <div class="form-group">
+                <label>Max Heart Rate:</label>
+                <input type="text" name="thalach" required>
+            </div>
+            <div class="form-group">
+                <label>Exercise Induced Angina (1=yes, 0=no):</label>
+                <input type="text" name="exang" required>
+            </div>
+            <div class="form-group">
+                <label>Oldpeak:</label>
+                <input type="text" name="oldpeak" required>
+            </div>
+            <div class="form-group">
+                <label>Slope (0–2):</label>
+                <input type="text" name="slope" required>
+            </div>
+            <div class="form-group">
+                <label>Number of Major Vessels (0–3):</label>
+                <input type="text" name="ca" required>
+            </div>
+            <div class="form-group">
+                <label>Thal (1=normal, 2=fixed defect, 3=reversible):</label>
+                <input type="text" name="thal" required>
+            </div>
+            <button type="submit" class="submit-btn">Predict</button>
+        </form>
+    </div>
+</body>
+</html>
